@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Vanitha 👋
 
-<!--
-**Vanithaks28/Vanithaks28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE-AIML student from Mysore, India, passionate about programming and problem solving.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages:** C, Python
+- **Concepts:** Data Structures, File Handling
+- **Tools:** Git, GitHub, VS Code, Ubuntu
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- [Student Record System](https://github.com/Vanithaks28/student-record-system): record management in C
+- [AI Resume Analyzer](https://github.com/Vanithaks28/AI-Resume-Analyzer): resume analysis in Python
+- [Data Structures](https://github.com/Vanithaks28/data-structure): implementations of core data structures
+
+## 📫 Contact
+- LinkedIn: Vanitha k s
+- Email: vanithagowda205@gmail.com
