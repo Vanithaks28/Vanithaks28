@@ -13,5 +13,5 @@ CSE-AIML student from Mysore, India, passionate about programming and problem so
 - [Data Structures](https://github.com/Vanithaks28/data-structure): implementations of core data structures
 
 ## 📫 Contact
-- LinkedIn: Vanitha k s
+- LinkedIn: Vanitha k s (https://www.linkedin.com/in/vanitha-k-s-461a5a358)
 - Email: vanithagowda205@gmail.com
